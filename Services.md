@@ -1,6 +1,6 @@
 # LocationService
 
-**This service will help you to start location tracking and will notify you if locations settings have been turned off**
+This service will help you to start location tracking and will notify you if locations settings have been turned off
 
 Add description to NSLocationAlwaysUsageDescription or NSLocationWhenInUseUsageDescription in order to use location Service
 Add property of LocationsService to your class and init it with valid arguments, add delegate and enjoy.
