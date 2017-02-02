@@ -1,0 +1,1 @@
+Contains structure of API client, request and response.
