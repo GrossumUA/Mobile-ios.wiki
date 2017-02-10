@@ -45,3 +45,5 @@ Here we have:
 		//MARK: - Functions internal 
 		func configure<T>(viewModel: T) { }
 	}
+
+For better understanding you can check example project.
