@@ -29,14 +29,17 @@ Here we have:
 
         class SomeView: UIView, ArrayTableViewProtocol { 
         	    typealias ViewModelType = SomeDataSourceViewModel
-                    var arrayDataVM: ViewModelType?
+        	    var arrayDataVM: ViewModelType?
         }
 
  - ViewModel class
 
         class SomeViewModel: ArrayTableViewModelProtocol {
-         	typealias CellType = SomeCell
-         	var arrayDataSource: TableViewArrayDataSource?
+        	    typealias ModelType = SomeModel
+        	    typealias CellType = SomeCell
+    
+        	    var arrayData: [ModelType]
+        	    var arrayDataSource: TableViewArrayDataSource?
          }
 
  - Cell class
