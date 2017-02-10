@@ -29,7 +29,7 @@ Here we have:
 
         class SomeView: UIView, ArrayTableViewProtocol { 
         	    typealias ViewModelType = SomeDataSourceViewModel
-        	    var arrayDataVM: ViewModelType?
+        	    var arrayDataVM: ViewModelType? // init view model with array of models
         }
 
  - ViewModel class
@@ -40,6 +40,15 @@ Here we have:
     
         	    var arrayData: [ModelType]
         	    var arrayDataSource: TableViewArrayDataSource?
+
+        	    required init(array: [ListModel]) {
+        	            	    self.arrayData = array
+        	            	    let some = createViewModels(fromModels: array)
+        	            	    let sectionModel = SectionModel(withItems: some, header: nil, footer: nil)
+        	            	    self.arrayDataSource = TableViewArrayDataSource(sections: [sectionModel],
+        	            	            	            	            	    reuseIdentifier: SomeCell.reuseIdentifier)
+    }
+
          }
 
  - Cell class
