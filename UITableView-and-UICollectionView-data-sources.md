@@ -5,7 +5,7 @@ In many projects we use UITableView, UICollectionView for displaying some lists 
 We were looking for simple and fast solution for implementation of those protocols and after some time we came to solution below.
 Here we have:
 1. Required.
-   1.1 AbstractDataSource.swift - abstract data source that describes required methods.
+1.1 AbstractDataSource.swift - abstract data source that describes required methods.
    1.2 ArrayDataSource.swift - default implementation of data source  that uses array.
    1.3 ConfigurableCell.swift - protocol that describes required methods of any cell.
    1.4 FRCDataSource.swift - default implementation of data source  that uses FRC.
