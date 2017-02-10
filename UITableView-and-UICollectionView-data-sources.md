@@ -28,7 +28,8 @@ Here we have:
  - View/ViewController class
 
         class SomeView: UIView, ArrayTableViewProtocol { 
-        	arrayDataVM: ViewModelType? {} 
+        	    typealias ViewModelType = SomeDataSourceViewModel
+    var arrayDataVM: ViewModelType?
         }
 
  - ViewModel class
