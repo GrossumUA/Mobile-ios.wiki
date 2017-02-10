@@ -29,7 +29,7 @@ Here we have:
 
         class SomeView: UIView, ArrayTableViewProtocol { 
         	    typealias ViewModelType = SomeDataSourceViewModel
-    var arrayDataVM: ViewModelType?
+                    var arrayDataVM: ViewModelType?
         }
 
  - ViewModel class
